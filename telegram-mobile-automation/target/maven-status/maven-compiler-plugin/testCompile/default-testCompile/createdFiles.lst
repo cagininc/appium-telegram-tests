@@ -1,0 +1,3 @@
+com/cagin/telegram/smoke/LaunchSmokeTest.class
+com/cagin/telegram/messaging/SavedMessagesSendTest.class
+com/cagin/telegram/base/BaseTelegram.class

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="3.455" tests="4" errors="0" skipped="2" failures="2">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/test-classes:/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/classes:/Users/caginince/.m2/repository/io/appium/java-client/9.4.0/java-client-9.4.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-api/4.28.0/selenium-api-4.28.0.jar:/Users/caginince/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.28.0/selenium-remote-driver-4.28.0.jar:/Users/caginince/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/caginince/.m2/repository/com/google/guava/guava/33.4.0-jre/guava-33.4.0-jre.jar:/Users/caginince/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/caginince/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/caginince/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/caginince/.m2/repository/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar:/Users/caginince/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-api/1.46.0/opentelemetry-api-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-context/1.46.0/opentelemetry-context-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.46.0/opentelemetry-exporter-logging-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.46.0/opentelemetry-sdk-common-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.46.0/opentelemetry-sdk-extension-autoconfigure-spi-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.46.0/opentelemetry-sdk-extension-autoconfigure-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.46.0-alpha/opentelemetry-api-incubator-1.46.0-alpha.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.46.0/opentelemetry-sdk-trace-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.46.0/opentelemetry-sdk-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.46.0/opentelemetry-sdk-metrics-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.46.0/opentelemetry-sdk-logs-1.46.0.jar:/Users/caginince/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-http/4.28.0/selenium-http-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-json/4.28.0/selenium-json-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.28.0/selenium-manager-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-os/4.28.0/selenium-os-4.28.0.jar:/Users/caginince/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-support/4.28.0/selenium-support-4.28.0.jar:/Users/caginince/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/caginince/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/caginince/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-java/4.28.0/selenium-java-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.28.0/selenium-chrome-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.28.0/selenium-chromium-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v130/4.28.0/selenium-devtools-v130-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v131/4.28.0/selenium-devtools-v131-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v132/4.28.0/selenium-devtools-v132-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.28.0/selenium-devtools-v85-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.28.0/selenium-edge-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.28.0/selenium-firefox-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.28.0/selenium-ie-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.28.0/selenium-safari-driver-4.28.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-testng/2.29.0/allure-testng-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-java-commons/2.29.0/allure-java-commons-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-model/2.29.0/allure-model-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-test-filter/2.29.0/allure-test-filter-2.29.0.jar:/Users/caginince/.m2/repository/io/github/cdimascio/java-dotenv/5.2.2/java-dotenv-5.2.2.jar:/Users/caginince/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.4.0/kotlin-stdlib-1.4.0.jar:/Users/caginince/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.4.0/kotlin-stdlib-common-1.4.0.jar:/Users/caginince/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/caginince/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/Users/caginince/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/caginince/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Europe/Istanbul"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="TR"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/surefire/surefirebooter-20250908123658704_3.jar /Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/surefire 2025-09-08T12-36-58_368-jvmRun1 surefire-20250908123658704_1tmp surefire_0-20250908123658704_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/test-classes:/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/classes:/Users/caginince/.m2/repository/io/appium/java-client/9.4.0/java-client-9.4.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-api/4.28.0/selenium-api-4.28.0.jar:/Users/caginince/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.28.0/selenium-remote-driver-4.28.0.jar:/Users/caginince/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/caginince/.m2/repository/com/google/guava/guava/33.4.0-jre/guava-33.4.0-jre.jar:/Users/caginince/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/caginince/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/caginince/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/caginince/.m2/repository/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.jar:/Users/caginince/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.28.0-alpha/opentelemetry-semconv-1.28.0-alpha.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-api/1.46.0/opentelemetry-api-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-context/1.46.0/opentelemetry-context-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.46.0/opentelemetry-exporter-logging-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.46.0/opentelemetry-sdk-common-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.46.0/opentelemetry-sdk-extension-autoconfigure-spi-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.46.0/opentelemetry-sdk-extension-autoconfigure-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.46.0-alpha/opentelemetry-api-incubator-1.46.0-alpha.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.46.0/opentelemetry-sdk-trace-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.46.0/opentelemetry-sdk-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.46.0/opentelemetry-sdk-metrics-1.46.0.jar:/Users/caginince/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.46.0/opentelemetry-sdk-logs-1.46.0.jar:/Users/caginince/.m2/repository/net/bytebuddy/byte-buddy/1.15.11/byte-buddy-1.15.11.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-http/4.28.0/selenium-http-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-json/4.28.0/selenium-json-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.28.0/selenium-manager-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-os/4.28.0/selenium-os-4.28.0.jar:/Users/caginince/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-support/4.28.0/selenium-support-4.28.0.jar:/Users/caginince/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/caginince/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/caginince/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-java/4.28.0/selenium-java-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.28.0/selenium-chrome-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.28.0/selenium-chromium-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v130/4.28.0/selenium-devtools-v130-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v131/4.28.0/selenium-devtools-v131-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v132/4.28.0/selenium-devtools-v132-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.28.0/selenium-devtools-v85-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.28.0/selenium-edge-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.28.0/selenium-firefox-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.28.0/selenium-ie-driver-4.28.0.jar:/Users/caginince/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.28.0/selenium-safari-driver-4.28.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-testng/2.29.0/allure-testng-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-java-commons/2.29.0/allure-java-commons-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-model/2.29.0/allure-model-2.29.0.jar:/Users/caginince/.m2/repository/io/qameta/allure/allure-test-filter/2.29.0/allure-test-filter-2.29.0.jar:/Users/caginince/.m2/repository/io/github/cdimascio/java-dotenv/5.2.2/java-dotenv-5.2.2.jar:/Users/caginince/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib/1.4.0/kotlin-stdlib-1.4.0.jar:/Users/caginince/.m2/repository/org/jetbrains/kotlin/kotlin-stdlib-common/1.4.0/kotlin-stdlib-common-1.4.0.jar:/Users/caginince/.m2/repository/org/jetbrains/annotations/13.0/annotations-13.0.jar:/Users/caginince/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/Users/caginince/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/caginince/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/caginince"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/target/surefire/surefirebooter-20250908123658704_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
+    <property name="user.name" value="caginince"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="12.7.6"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
+    <property name="localRepository" value="/Users/caginince/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/mk/80dx42294jv0xgdgz4ksp3pm0000gn/T/"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/caginince/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="setUp" classname="com.cagin.telegram.smoke.LaunchSmokeTest" time="3.088">
+    <failure message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. &#10;Host info: host: &apos;192.168.1.38&apos;, ip: &apos;fe80:0:0:0:898:35ff:d940:56db%en0&apos;&#10;Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;12.7.6&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]&#10;Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}" type="org.openqa.selenium.SessionNotCreatedException"><![CDATA[org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: '192.168.1.38', ip: 'fe80:0:0:0:898:35ff:d940:56db%en0'
+Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '12.7.6', java.version: '21.0.7'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]
+Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:563)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:313)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:174)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:113)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:109)
+	at com.cagin.telegram.base.BaseTelegram.setUp(BaseTelegram.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:497)
+	at io.appium.java_client.internal.filters.AppiumIdempotencyFilter.lambda$apply$0(AppiumIdempotencyFilter.java:35)
+	at io.appium.java_client.internal.filters.AppiumUserAgentFilter.lambda$apply$0(AppiumUserAgentFilter.java:87)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$1(JdkHttpClient.java:384)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:952)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:456)
+	... 9 more
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1041)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:227)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:280)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$2(PlainHttpConnection.java:238)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	... 3 more
+Caused by: java.nio.channels.ClosedChannelException
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:202)
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:786)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:874)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:210)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:212)
+	... 9 more
+]]></failure>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="launchSmoke" classname="com.cagin.telegram.smoke.LaunchSmokeTest" time="0.0">
+    <skipped message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. &#10;Host info: host: &apos;192.168.1.38&apos;, ip: &apos;fe80:0:0:0:898:35ff:d940:56db%en0&apos;&#10;Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;12.7.6&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]&#10;Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}"/>
+  </testcase>
+  <testcase name="setUp" classname="com.cagin.telegram.messaging.SavedMessagesSendTest" time="0.044">
+    <failure message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. &#10;Host info: host: &apos;192.168.1.38&apos;, ip: &apos;fe80:0:0:0:898:35ff:d940:56db%en0&apos;&#10;Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;12.7.6&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]&#10;Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}" type="org.openqa.selenium.SessionNotCreatedException"><![CDATA[org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. 
+Host info: host: '192.168.1.38', ip: 'fe80:0:0:0:898:35ff:d940:56db%en0'
+Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Mac OS X', os.arch: 'x86_64', os.version: '12.7.6', java.version: '21.0.7'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]
+Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:563)
+	at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:313)
+	at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:174)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+	at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:113)
+	at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:109)
+	at com.cagin.telegram.base.BaseTelegram.setUp(BaseTelegram.java:38)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:155)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.executeMulti(TestNGDirectoryTestSuite.java:169)
+	at org.apache.maven.surefire.testng.TestNGDirectoryTestSuite.execute(TestNGDirectoryTestSuite.java:88)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:137)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.io.UncheckedIOException: java.net.ConnectException
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:497)
+	at io.appium.java_client.internal.filters.AppiumIdempotencyFilter.lambda$apply$0(AppiumIdempotencyFilter.java:35)
+	at io.appium.java_client.internal.filters.AppiumUserAgentFilter.lambda$apply$0(AppiumUserAgentFilter.java:87)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$1(JdkHttpClient.java:384)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:952)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:456)
+	... 9 more
+Caused by: java.net.ConnectException
+	at java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1041)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:227)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:280)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$2(PlainHttpConnection.java:238)
+	at java.base/java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934)
+	at java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911)
+	at java.base/java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773)
+	... 3 more
+Caused by: java.nio.channels.ClosedChannelException
+	at java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:202)
+	at java.base/sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:786)
+	at java.base/sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:874)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:210)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:571)
+	at java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:212)
+	... 9 more
+]]></failure>
+  </testcase>
+  <testcase name="sendTextToSavedMessages" classname="com.cagin.telegram.messaging.SavedMessagesSendTest" time="0.0">
+    <skipped message="Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. &#10;Host info: host: &apos;192.168.1.38&apos;, ip: &apos;fe80:0:0:0:898:35ff:d940:56db%en0&apos;&#10;Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;&#10;System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;x86_64&apos;, os.version: &apos;12.7.6&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Command: [null, newSession {capabilities=[Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}]}]&#10;Capabilities {appium:appActivity: org.telegram.ui.LaunchActivity, appium:appPackage: org.telegram.messenger, appium:appWaitActivity: *, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:disableWindowAnimation: true, appium:newCommandTimeout: 120, appium:noReset: true, appium:settingsAppStartTimeout: 15000, appium:skipLogcatCapture: true, appium:unlockKey: 123654, appium:unlockType: pin, platformName: ANDROID}"/>
+  </testcase>
+</testsuite>

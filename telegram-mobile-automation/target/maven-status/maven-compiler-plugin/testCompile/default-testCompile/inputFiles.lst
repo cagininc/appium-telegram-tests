@@ -1,0 +1,5 @@
+/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/src/test/java/com/cagin/telegram/smoke/LaunchSmokeTest.java
+/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/src/test/java/com/cagin/telegram/messaging/SavedMessagesSendTest.java
+/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/src/test/java/com/cagin/telegram/settingsTests/ThemeToggleTest.java
+/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/src/test/java/com/cagin/telegram/messaging/OfflineSendRetryTest.java
+/Users/caginince/Desktop/telegram-mobile-automation/telegram-mobile-automation/src/test/java/com/cagin/telegram/base/BaseTelegram.java
